@@ -1,6 +1,6 @@
 # The Last City · 空白的世界
 
-一款用 Unreal Engine 5.8 制作的第一人称城市漫游游戏。从灰街穿堂走上钢桥，白街尽头的门通往峡谷。再往里走，黑蓝侧巷、玻璃坡廊和悬在雾里的旧钢道连成一条回路。
+一款用 Unreal Engine 5.8 制作的第一人称城市漫游游戏，是我心中世界的映照。
 
 ![黑蓝侧街回望雾中的主街，v10 实机画面](docs/iterations/v10/black-street-return.jpg)
 
