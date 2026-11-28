@@ -2,7 +2,7 @@
 
 一款用 Unreal Engine 5.8 制作的第一人称城市漫游游戏，是我心中世界的映照。
 
-![黑蓝侧街回望雾中的主街，v10 实机画面](docs/iterations/v10/black-street-return.jpg)
+![玻璃坡廊出口的旧钢场，右坡、黑钢柱与断桥，v11 实机画面](docs/iterations/v11/right-ramp-after.jpg)
 
 ## 城市怎样建起来
 
@@ -17,6 +17,6 @@
 
 ## Windows 试玩版
 
-**[下载 v0.10.0 Windows x64 试玩版](https://github.com/hsbslscswda/The-Last-City/releases/download/v0.10.0/The-Last-City-v0.10.0-Windows-x64.zip)** · [发行说明与 SHA-256](https://github.com/hsbslscswda/The-Last-City/releases/tag/v0.10.0)
+**[下载 v0.11.0 Windows x64 试玩版](https://github.com/hsbslscswda/The-Last-City/releases/download/v0.11.0/The-Last-City-v0.11.0-Windows-x64.zip)** · [发行说明与 SHA-256](https://github.com/hsbslscswda/The-Last-City/releases/tag/v0.11.0)
 
-解压整个 ZIP，双击 **The Last City.exe** 即可离线漫游。使用 WASD 和鼠标移动，按 F8 选择声音输出设备，按 Esc 退出。
+解压整个 ZIP，双击 **The Last City.exe** 即可离线漫游。开始后用 WASD 和鼠标移动，按 Esc 暂停，按 F8 选择游戏的声音输出设备。
