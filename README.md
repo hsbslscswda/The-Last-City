@@ -16,4 +16,6 @@
 
 ## Windows 试玩版
 
-发行目标为 Windows x64 离线游戏。首个公开下载包正在进行打包和独立启动验证。[GitHub Releases](https://github.com/hsbslscswda/The-Last-City/releases)
+**[下载 v0.10.0 Windows x64 试玩版](https://github.com/hsbslscswda/The-Last-City/releases/download/v0.10.0/The-Last-City-v0.10.0-Windows-x64.zip)** · [发行说明与 SHA-256](https://github.com/hsbslscswda/The-Last-City/releases/tag/v0.10.0)
+
+解压整个 ZIP，双击 **The Last City.exe** 即可离线漫游。使用 WASD 和鼠标移动，按 F8 选择声音输出设备，按 Esc 退出。
